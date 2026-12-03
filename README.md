@@ -24,13 +24,15 @@ Zero dependencies. Node.js >= 18.
 | `src/services.js` | One **common service engine** + a catalog: each service only declares where cost comes from (provider invoice *or* bank debits), who pays, the fee (fixed / percent / none) and its accounts. Grace months after a member leaves; anything unassigned goes to review |
 | `src/members.js` | Members and properties with dated residence history; bills resolve to the personal account owner or to the resident of the house on that date |
 | `src/vouchers.js` | Payment vouchers: sequential per-year numbering, totals, amount in words, printable text |
+| `src/socialsec.js` | Social-security (IESS-style) debit classification per employer: contributions, reserve funds, loans, adjustments; monthly ledger by member |
+| `src/severance.js` | Illustrative severance calculator (13th/14th salary, vacations, notice, dismissal) — teaching model, not legal advice |
 
 ## Run
 
 ```
 npm run demo          # bills -> Odoo journal import (+ review file)
 npm run demo:cashflow # bank ledger -> detected services -> payer decision -> voucher
-npm test              # 15 tests, node:test
+npm test              # 19 tests, node:test
 ```
 
 Demo output on the sample data: 8 bills -> 5 entries posted, 5 rows in the review file (2 possible duplicates, 2 fuzzy matches to confirm, 1 unknown holder).
