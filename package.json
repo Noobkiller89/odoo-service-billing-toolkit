@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "demo": "node src/cli.js data/sample_bills.csv data/members.csv out/odoo_journal_import.csv",
+    "demo:cashflow": "node src/demo_cashflow.js",
     "test": "node --test"
   },
   "engines": { "node": ">=18" }

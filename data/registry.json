@@ -1,0 +1,23 @@
+{
+  "houses": [
+    { "id": "H1", "rpaNo": "RPA-001", "address": "12 Example Street", "neighborhood": "North Hills", "gasAccount": "880" },
+    { "id": "H2", "rpaNo": "RPA-002", "address": "48 Sample Avenue", "neighborhood": "Lakeside", "gasAccount": "881" }
+  ],
+  "members": [
+    {
+      "id": "M1", "fullName": "Alice Carter", "missionStart": "2025-01-01", "jurisdiction": "UIO", "status": "ACTIVE",
+      "landlineAccount": "70011", "telcoAAccount": "ACC-1001",
+      "residenceHistory": [{ "houseId": "H1", "startDate": "2025-01-01" }]
+    },
+    {
+      "id": "M2", "fullName": "Ben Nguyen", "missionStart": "2024-03-01", "missionEnd": "2026-05-31", "jurisdiction": "UIO", "status": "ENDED",
+      "landlineAccount": "70012",
+      "residenceHistory": [{ "houseId": "H2", "startDate": "2024-03-01", "endDate": "2026-05-31" }]
+    },
+    {
+      "id": "M3", "fullName": "Carla Diaz Ortega", "missionStart": "2026-06-15", "jurisdiction": "GYE", "status": "ACTIVE",
+      "landlineAccount": "70013",
+      "residenceHistory": [{ "houseId": "H2", "startDate": "2026-06-15" }]
+    }
+  ]
+}
