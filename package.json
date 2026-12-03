@@ -1,0 +1,12 @@
+{
+  "name": "odoo-service-billing-toolkit",
+  "version": "0.1.0",
+  "description": "Turn monthly service bills (telecom, utilities, social security) into Odoo-ready journal-entry imports, with member mapping, duplicate detection and amount-in-words for checks. Synthetic demo data only.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo": "node src/cli.js data/sample_bills.csv data/members.csv out/odoo_journal_import.csv",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
